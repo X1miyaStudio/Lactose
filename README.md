@@ -87,3 +87,16 @@ Minecraft Java Edition **1.20.5 – 26.3+** · Vanilla datapack · Namespace `la
 [![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/pwk6X8ecNJ)
 
 </div>
+
+## In-Game Gallery
+
+<table>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/01_lactose_homestead.png" alt="Lactose — Alpine Dairy Homestead" width="100%" /><br/><sub>Lactose — Alpine Dairy Homestead</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/02_lactose_veranda.png" alt="Lactose — Dairy Bakery Veranda" width="100%" /><br/><sub>Lactose — Dairy Bakery Veranda</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/03_lactose_free_milk.png" alt="Lactose — Lactose-Free Milk Tooltip" width="100%" /><br/><sub>Lactose — Lactose-Free Milk Tooltip</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/04_lactose_free_cake.png" alt="Lactose — Lactose-Free Cake Tooltip" width="100%" /><br/><sub>Lactose — Lactose-Free Cake Tooltip</sub></td>
+  </tr>
+</table>

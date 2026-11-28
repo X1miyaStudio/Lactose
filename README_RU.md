@@ -87,3 +87,16 @@ Minecraft Java Edition **1.20.5 – 26.3+** · Ванильный датапак
 [![Discord](https://img.shields.io/badge/Discord-Сообщество-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/pwk6X8ecNJ)
 
 </div>
+
+## Галерея скриншотов
+
+<table>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/01_lactose_homestead.png" alt="Альпийская молочная ферма и пастбище" width="100%" /><br/><sub>Альпийская молочная ферма и пастбище</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/02_lactose_veranda.png" alt="Веранда с тортом и коровами" width="100%" /><br/><sub>Веранда с тортом и коровами</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/03_lactose_free_milk.png" alt="Тултип безлактозного молока" width="100%" /><br/><sub>Тултип безлактозного молока</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/04_lactose_free_cake.png" alt="Тултип безлактозного торта" width="100%" /><br/><sub>Тултип безлактозного торта</sub></td>
+  </tr>
+</table>
