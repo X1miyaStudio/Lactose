@@ -11,5 +11,6 @@ scoreboard players set @s lactose.severe 0
 scoreboard players set @s lactose.free 0
 scoreboard players set @s lactose.food 0
 scoreboard players set @s lactose.cake 0
+scoreboard players set @s lactose.eat_cake 0
 scoreboard players set @s lactose.freecake 0
 tellraw @s [{"text":"[Lactose] ","color":"aqua"},{"text":"Your Lactose stats were reset.","color":"gray"}]

@@ -12,6 +12,7 @@ scoreboard objectives remove lactose.severe
 scoreboard objectives remove lactose.free
 scoreboard objectives remove lactose.food
 scoreboard objectives remove lactose.cake
+scoreboard objectives remove lactose.eat_cake
 scoreboard objectives remove lactose.slice
 scoreboard objectives remove lactose.ray
 scoreboard objectives remove lactose.freecake

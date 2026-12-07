@@ -13,6 +13,7 @@ scoreboard objectives add lactose.severe dummy
 scoreboard objectives add lactose.free dummy
 scoreboard objectives add lactose.food dummy
 scoreboard objectives add lactose.cake minecraft.used:minecraft.cake
+scoreboard objectives add lactose.eat_cake minecraft.custom:minecraft.eat_cake_slice
 scoreboard objectives add lactose.slice dummy
 scoreboard objectives add lactose.ray dummy
 scoreboard objectives add lactose.freecake dummy
@@ -23,5 +24,6 @@ execute unless score $decay lactose.config matches 1.. run scoreboard players se
 scoreboard players set $lucky_mod lactose.config 13
 scoreboard players set $disaster_mod lactose.config 9
 recipe give @a lactose:lactose_free_milk
+recipe give @a lactose:lactose_free_cake
 
 tellraw @a[tag=lactose.admin] [{"text":"[Lactose] ","color":"aqua"},{"text":"Loaded. Use /function lactose:admin/help for commands.","color":"gray"}]

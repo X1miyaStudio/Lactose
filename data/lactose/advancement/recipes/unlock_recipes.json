@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "has_milk_bucket": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:milk_bucket"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "lactose:lactose_free_milk",
+      "lactose:lactose_free_cake"
+    ]
+  },
+  "sends_telemetry_event": false
+}
