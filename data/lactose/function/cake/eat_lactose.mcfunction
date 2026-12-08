@@ -1,3 +1,4 @@
+scoreboard players set @s lactose.eat_cake 0
 advancement grant @s only lactose:lactose_cake
 scoreboard players add @s lactose.food 1
 scoreboard players set @s lactose.had 1

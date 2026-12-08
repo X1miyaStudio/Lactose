@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "drink_free_milk": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:milk_bucket",
+          "components": {
+            "minecraft:custom_data": {
+              "lactose_free": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "lactose:drink_free_trigger"
+  },
+  "sends_telemetry_event": false
+}

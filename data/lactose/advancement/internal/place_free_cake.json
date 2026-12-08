@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "place_free_cake": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "minecraft:cake"
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "minecraft:cake",
+              "components": {
+                "minecraft:custom_data": {
+                  "lactose_free_cake": 1
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "lactose:cake/place_free_trigger"
+  },
+  "sends_telemetry_event": false
+}

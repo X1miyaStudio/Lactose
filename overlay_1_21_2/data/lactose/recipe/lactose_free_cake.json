@@ -2,15 +2,16 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "pattern": [
-    "AAA",
+    "AHA",
     "BEB",
     "CCC"
   ],
   "key": {
     "A": "minecraft:milk_bucket",
+    "H": "minecraft:honey_bottle",
     "B": "minecraft:sugar",
     "C": "minecraft:wheat",
-    "E": "#minecraft:eggs"
+    "E": "minecraft:egg"
   },
   "result": {
     "count": 1,
@@ -18,7 +19,7 @@
     "components": {
       "minecraft:item_name": "{\"text\":\"Lactose-Free Cake\",\"color\":\"aqua\",\"italic\":false}",
       "minecraft:lore": [
-        "{\"text\":\"Baked with lactose-free milk.\",\"color\":\"gray\",\"italic\":false}",
+        "{\"text\":\"Baked with lactose-free milk and honey.\",\"color\":\"gray\",\"italic\":false}",
         "{\"text\":\"Slices do not trigger Lactose.\",\"color\":\"dark_aqua\",\"italic\":false}"
       ],
       "minecraft:custom_data": {

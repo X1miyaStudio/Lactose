@@ -2,12 +2,13 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "pattern": [
-    "AAA",
+    "AHA",
     "BEB",
     "CCC"
   ],
   "key": {
     "A": "minecraft:milk_bucket",
+    "H": "minecraft:honey_bottle",
     "B": "minecraft:sugar",
     "C": "minecraft:wheat",
     "E": "#minecraft:eggs"
@@ -23,7 +24,7 @@
       },
       "minecraft:lore": [
         {
-          "text": "Baked with lactose-free milk.",
+          "text": "Baked with lactose-free milk and honey.",
           "color": "gray",
           "italic": false
         },
